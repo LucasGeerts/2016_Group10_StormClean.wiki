@@ -4,11 +4,3 @@
 
 The plugin allows the user to analyse Voluntary Geographic Information (**VGI**) provided by citizens of a storm struck city. StormClean prioritises information based on predefined or user-defined knowledge, allowing the usergroup to vary. It gives the full capabilities of a modern SDSS and provides both cartographic as well as tabular output.
 
-## Table of Contents
-* [[Introduction|Introduction]]
-* [[How-to|How-to]]
-* [[Concept|Concept]]
-* [[Development|Development]]
-* [[Reference|Reference]]
-* [[Known Issues|Known Issues]]
-* [[Authors|Authors]]
