@@ -5,3 +5,5 @@ StormClean is ......................
 
 ### Information needed
 ### Concept imagery
+
+![MockupGUI](https://github.com/LucasGeerts/GEO1005-Group-10-2016/blob/master/Images/Window1.PNG)
