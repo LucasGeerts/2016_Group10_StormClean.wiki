@@ -13,6 +13,14 @@ When he has decided where to go, he presses a button to state he is going there,
 ![UserFlowchart](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/Untitled%20Diagram%20(4).png)
 
 ### Information needed
+####Citizens
+-	Location of incident
+
+####User
+
+####Pre-defined
+
+
 ### Concept imagery
 
 ![Flowchart](https://github.com/LucasGeerts/GEO1005-Group-10-2016/blob/master/Flowchart2.png)
