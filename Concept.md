@@ -22,7 +22,7 @@ The citizens that report the incidents have several options when reporting, thes
 The times an incident is mentioned has an influence on the importance of it. If more people report an incident more people suffer from the incident, and thus is it more important for the cleanup team to go there. An incident that is reported multiple times it will get 0,5 points extra per report.
 Time is also important for the importance of an incident, when the incident is reported a while ago the incident must get priority to an incident that is reported a shorter time ago. For this reason the incident gets another 0,5 points extra after not being cleaned up for each 30 minutes. 
 
-Blocked road:
+#Blocked road:
 -	_5:_ Vehicle
 -	_5:_ Tree
 -	_2:_ Branches
@@ -31,7 +31,7 @@ Blocked road:
 -	_2:_ Other small object (<= 50% blocked road)
 -	_4:_ Other Large object (>50% blocked road)
 
-Water damage:
+#Water damage:
 -	Flooded basement
 	-	_3:_ Residential
 	-	_3:_ Commercial
@@ -44,7 +44,7 @@ Water damage:
 -	_1:_ Flooded vehicle
 -	_1:_ Flooded watervehicle
 
-Building damage:
+#Building damage:
 -	_2:_ Roof damage
 -	_2:_ Facade damage
 -	_2:_ Glass damage
@@ -52,19 +52,17 @@ Building damage:
 -	_4:_ Fire damage
 -	_4:_ Smoke damage
 
-Power outage:
+#Power outage:
 -	_2:_ Residential
 -	_3:_ Industrial
 -	_3:_ Commercial
 - 	_3:_ Governmental
 -	_3:_ Public Transport
 
-Infrastructure:
+#Infrastructure:
 - 	_4:_ Train
 -	_4:_ Tram
 -	_4:_ Metro
 
-Other damage:
+#Other damage:
 -	_2:_ Overturned watervehicle
-
-
