@@ -24,47 +24,47 @@ Time is also important for the importance of an incident, when the incident is r
 
 Blocked road:
 -	_5:_ Vehicle
--	5: Tree
--	2: Branches
--	4: Street furniture
--	4: Flooded street
--	2: Other small object (<= 50% blocked road)
--	4: Other Large object (>50% blocked road)
+-	_5:_ Tree
+-	_2:_ Branches
+-	_4:_ Street furniture
+-	_4:_ Flooded street
+-	_2:_ Other small object (<= 50% blocked road)
+-	_4:_ Other Large object (>50% blocked road)
 
 Water damage:
 -	Flooded basement
-	-	3: Residential
-	-	3: Commercial
-	- 	3: Public Transport
+	-	_3:_ Residential
+	-	_3:_ Commercial
+	- 	_3:_ Public Transport
 -	Flooded ground floor
-	-	5: Residential
-	-	5: Commercial
-	- 	5: Public Transport
--	1: Flooded garden
--	1: Flooded vehicle
--	1: Flooded watervehicle
+	-	_5:_ Residential
+	-	_5:_ Commercial
+	- 	_5:_ Public Transport
+-	_1:_ Flooded garden
+-	_1:_ Flooded vehicle
+-	_1:_ Flooded watervehicle
 
 Building damage:
--	2: Roof damage
--	2: Facade damage
--	2: Glass damage
--	3: Entrypoint damage
--	4: Fire damage
--	4: Smoke damage
+-	_2:_ Roof damage
+-	_2:_ Facade damage
+-	_2:_ Glass damage
+-	_3:_ Entrypoint damage
+-	_4:_ Fire damage
+-	_4:_ Smoke damage
 
 Power outage:
--	2: Residential
--	3: Industrial
--	3: Commercial
-- 	3: Governmental
--	3: Public Transport
+-	_2:_ Residential
+-	_3:_ Industrial
+-	_3:_ Commercial
+- 	_3:_ Governmental
+-	_3:_ Public Transport
 
 Infrastructure:
-- 	4: Train
--	4: Tram
--	4: Metro
+- 	_4:_ Train
+-	_4:_ Tram
+-	_4:_ Metro
 
 Other damage:
--	2: Overturned watervehicle
+-	_2:_ Overturned watervehicle
 
 
