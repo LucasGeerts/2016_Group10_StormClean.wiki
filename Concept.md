@@ -14,11 +14,40 @@ When he has decided where to go, he presses a button to state he is going there,
 
 ### Information needed
 ####Citizens
+- 	What happened?
 -	Location of incident
+-	Photos _(optional)_
+-	Manual discription _(optional)_
 
 ####User
+-	UserId
+-	Location of vehicle/user
+-	Neighbourhood it works in
 
 ####Pre-defined
+-	Buildings
+	-	Location
+	-	Id of the building
+	-	Polygon
+	-	Function
+	-	Year built
+	-	In use?
+-	Trees
+	-	Location
+	-	Id of the tree
+	-	Type
+	-	Diameter treetop
+	-	Diameter stem
+-	Roads
+	-	Location
+	-	Id of the road
+	-	For what vehicle?
+-	Neighbourhood
+	-	Location
+	-	Id of the neighbourhood
+	-	Polygon
+	-	Name of neighbourhood
+-	
 
 
 ### Concept imagery
