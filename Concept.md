@@ -47,7 +47,12 @@ When he has decided where to go, he presses a button to state he is going there,
 	-	Id of the neighbourhood
 	-	Polygon
 	-	Name of neighbourhood
--	
+	-	Street names
+-	Public transport
+	-	Location
+	-	Id of the route
+	-	Type of public transport
+
 
 
 ### Concept imagery
