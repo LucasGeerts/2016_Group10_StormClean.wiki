@@ -9,7 +9,7 @@ All incidents are mentioned in the list on the right. By default, the top incide
 
 When he has decided where to go, he presses a button to state he is going there, so for the other users, this incident will be labeled "in progress" in their priority list, so they know they don't have to go there anymore. For the user, the systems then also sets the navigation address to the location of the incident and will function like a route planner. When the user has arrived at the location he can inspect the incident on his own and decide if he might need help cleaning up this incident. If he does so, the incident will be reported "help needed" in the priority lists and other users will come and help. If the incident has been fixed, the user can state that in the interface, and then the incident will be deleted. There will also be an option that the user did not fix the problem, then he can choose again to either delete or postpone the incident. 
 
-Flowchart of the user
+####Flowchart of the user
 ![UserFlowchart](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/Untitled%20Diagram%20(4).png)
 
 ### Information needed
