@@ -1,3 +1,6 @@
+### 29-11-2016
+Making the user flowchart. -C
+
 ### 28-11-2016
 Adding of information to multiple pages of the wiki, including the introduction and concept. This information describes the user cases and information needed including diagrams. -D
 
