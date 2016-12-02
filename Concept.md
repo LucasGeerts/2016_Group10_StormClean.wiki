@@ -23,7 +23,7 @@ The times an incident is mentioned has an influence on the importance of it. If 
 Time is also important for the importance of an incident, when the incident is reported a while ago the incident must get priority to an incident that is reported a shorter time ago. For this reason the incident gets another 0,5 points extra after not being cleaned up for each 30 minutes. 
 
 Blocked road:
--	5: Vehicle
+-	_5:_ Vehicle
 -	5: Tree
 -	2: Branches
 -	4: Street furniture
