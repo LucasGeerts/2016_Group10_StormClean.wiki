@@ -22,7 +22,7 @@ The citizens that report the incidents have several options when reporting, thes
 The times an incident is mentioned has an influence on the importance of it. If more people report an incident more people suffer from the incident, and thus is it more important for the cleanup team to go there. An incident that is reported multiple times it will get 0,5 points extra per report.
 Time is also important for the importance of an incident, when the incident is reported a while ago the incident must get priority to an incident that is reported a shorter time ago. For this reason the incident gets another 0,5 points extra after not being cleaned up for each 30 minutes. 
 
-#####Blocked road:
+####Blocked road:
 -	_5:_ Vehicle
 -	_5:_ Tree
 -	_2:_ Branches
