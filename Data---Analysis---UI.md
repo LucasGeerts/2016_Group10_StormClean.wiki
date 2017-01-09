@@ -95,6 +95,7 @@ Time is also important for the importance of an incident, when the incident is r
 ![Flowchart](https://github.com/LucasGeerts/GEO1005-Group-10-2016/blob/master/Flowchart2.png)
 
 ## Analysis
+The SDSS has several analysis options:
 
 
 ## UI
