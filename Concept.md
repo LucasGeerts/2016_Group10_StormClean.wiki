@@ -73,9 +73,8 @@ When the user has arrived at the location he gets the information given again an
 
 ### Prioritizing the incidents
 The citizens that report the incidents have several options when reporting, these options are listed underneath. The numbers in front of the incident are the values of importance that is related to the incident. The higher the number the more important an incident is and the quicker help is needed from the clean up team.
-
-_The amount of times an incident is mentioned has an influence on the importance of it. If more people report an incident more people suffer from the incident, and thus is it more important for the cleanup team to go there. An incident that is reported multiple times it will get 0,5 points extra per report.
-Time is also important for the importance of an incident, when the incident is reported a while ago the incident must get priority to an incident that is reported a shorter time ago. For this reason the incident gets another 0,5 points extra after not being cleaned up for each 30 minutes. _
+(The amount of times an incident is mentioned has an influence on the importance of it. If more people report an incident more people suffer from the incident, and thus is it more important for the cleanup team to go there. An incident that is reported multiple times it will get 0,5 points extra per report.
+Time is also important for the importance of an incident, when the incident is reported a while ago the incident must get priority to an incident that is reported a shorter time ago. For this reason the incident gets another 0,5 points extra after not being cleaned up for each 30 minutes.)
 
 ####Blocked road:
 -	_5:_ Vehicle
