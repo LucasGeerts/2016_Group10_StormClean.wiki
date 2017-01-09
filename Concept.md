@@ -3,7 +3,10 @@ _As the plugin is developed for different users with a similar goal, the exact i
 
 The user of this plugin will be a member of the storm cleaning team of the municipality of Rotterdam. These people drive in cars equiped with tools to clear away all damage caused by a storm. He uses this plugin to determine where to drive and to communicate with other members of the team. 
 
-The first thing the user has to do, is to log-in. After that, he and his vehicle are located and everything he does, is saved on his account. When he is logged in, he sees the schreen as pictured below. 
+The first thing the user has to do, is to log-in. After that, he and his vehicle are located and everything he does, is saved on his account. 
+![Login screen](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/1Login.PNG)
+
+When he is logged in, he sees the schreen as pictured below. 
 ![MockupGUI](https://github.com/LucasGeerts/GEO1005-Group-10-2016/blob/master/Images/Window1.PNG)
 All incidents are mentioned in the list on the right. By default, the top incident, which has the highest priority, is selected. The user can have a look at all information: some photos, a description given by the one who made the incident, etc. On the map, the selected incident will be highlighted in a different colour. He then decides whether to go there. In most cases he will just go there, but if he decides it is not that urgent (or has any other reasons to do so), he gets the option to either delete or postpone the incident. After doing this he can select another incident from the priority list. Instead of selecting an incident from the priority list, he can also select one of the incidents displayed on the maps. This might be a good addition for the plug-in if the user is very close to a report. 
 
