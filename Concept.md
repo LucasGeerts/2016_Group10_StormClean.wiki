@@ -15,17 +15,11 @@ On the next page all incidents are mentioned in the list on the right and shown 
 Once an incident is selected some information on the incident is shown, such as the location, the name if possible some photos and/or a manual discription of the reporter. On this screen the user can decide whether to go to this incident or not. In most cases he will just go there, but if he decides it is not that urgent (or has any other reasons to do so), he gets the option to either delete or postpone the incident. If the user decides go to the incident it will get the quickest route to the incident on the next page.
 ![Information incident](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/4Information%20incident.PNG)
 
-
+The quickest route will be a small map with a line which is the quickest route, the user can click a button to approve he's arrived at the location of the incident. 
 ![Quickest route](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/5Navigation.PNG)
 
-
-
-When he has decided where to go, he presses a button to state he is going there, so for the other users, this incident will be labeled "in progress" in their priority list, so they know they don't have to go there anymore. For the user, the systems then also sets the navigation address to the location of the incident and will function like a route planner. When the user has arrived at the location he can inspect the incident on his own and decide if he might need help cleaning up this incident. If he does so, the incident will be reported "help needed" in the priority lists and other users will come and help. If the incident has been fixed, the user can state that in the interface, and then the incident will be deleted. There will also be an option that the user did not fix the problem, then he can choose again to either delete or postpone the incident. 
-
-[1 Login](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/1%20Login.PNG)
-[2 Select neighbourhood](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/2%20Select%20neighbouhood.PNG)
-[3 List map of incidents](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/3%20List%20map%20of%20incidents.PNG)
-[4 Information of incidents](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/4%20information%20of%20incidents.PNG)
+When the user has arrived at the location he gets the information given again and can inspect the incident on his own and decide if he might need help cleaning up this incident. If he does so he can click the button "I need help with this inciddent" and the incident will be reported "Help needed" in the priority lists and other users will come and help. If the incident has been fixed, the user can state that in the interface by clicking the button "I want to leave the incident", and then the incident will be deleted. There will also be an option that the user did not fix the problem, then he can choose again to either delete or postpone the incident.  
+![Incident in progress](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/6Working%20on%20incident.PNG)
 
 ####Flowchart of the user
 ![UserFlowchart](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/Untitled%20Diagram%20(4).png)
