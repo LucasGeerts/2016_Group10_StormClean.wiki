@@ -2,8 +2,8 @@ _As the plugin is developed for different users with a similar goal, the exact i
 
 The user of this plugin will be a member of the storm cleaning team of the municipality of Rotterdam. These people drive in cars equiped with tools to clear away all damage caused by a storm. He uses this plugin to determine where to drive and to communicate with other members of the team. 
 
-The first thing the user has to do, is to log-in. After that, he and his vehicle are located and everything he does, is saved on his account. 
-![Login screen](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/1Login.PNG)
+Once the user starts his working day the first thing he has to do is log-in. Each employee of the clean up team has it's own log-in information with password. By using a log-in, he and his vehicle are located and everything he does, is saved on his account. This gives the employer an opportunity to see where every employee is and what he/she is working on.
+[Link to log-in screen](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/1Login.PNG)
 
 When he is logged in, he sees the schreen as pictured below. This is a map of Rotterdam with a list next to it of all the neighbourhoods of Rotterdam. The user selects one of those neighbourhoods, this will be the neighbourhood he will work in and see the incidents from.
 ![Neighbourhoods](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/2Select%20neighbourhood.PNG)
