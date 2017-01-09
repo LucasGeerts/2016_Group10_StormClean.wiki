@@ -3,10 +3,13 @@ _As the plugin is developed for different users with a similar goal, the exact i
 The user of this plugin will be a member of the storm cleaning team of the municipality of Rotterdam. These people drive in cars equiped with tools to clear away all damage caused by a storm. He uses this plugin to determine where to drive and to communicate with other members of the team. 
 
 Once the user starts his working day the first thing he has to do is log-in. Each employee of the clean up team has it's own log-in information with password. By using a log-in, he and his vehicle are located and everything he does, is saved on his account. This gives the employer an opportunity to see where every employee is and what he/she is working on.
+
 [Link to log-in screen](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/1Login.PNG)
 
-When he is logged in, he sees the schreen as pictured below. This is a map of Rotterdam with a list next to it of all the neighbourhoods of Rotterdam. The user selects one of those neighbourhoods, this will be the neighbourhood he will work in and see the incidents from.
-![Neighbourhoods](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/2Select%20neighbourhood.PNG)
+When the user is logged in, he's started his woking day. On his screen he sees a map of Rotterdam and a list with all the neighbourhoods of the municipality. In this stage he decides in what area he will work today or this part of the day. Today the neighbourhood Feijenoord is assigned to him. He selects the area of Feijenoord and will confirm that he wants to go there.
+
+[Link to selecting neighbourhood](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/2Select%20neighbourhood.PNG)
+
 
 On the next page all incidents are mentioned in the list on the right and shown on the map on the left. The user can select an incident to see more information on the incident by clicking on the incident in the list. 
 ![Incidents] (https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/3Select%20incident.PNG)
