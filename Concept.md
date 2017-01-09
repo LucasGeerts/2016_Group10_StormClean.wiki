@@ -6,9 +6,19 @@ The user of this plugin will be a member of the storm cleaning team of the munic
 The first thing the user has to do, is to log-in. After that, he and his vehicle are located and everything he does, is saved on his account. 
 ![Login screen](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/1Login.PNG)
 
-When he is logged in, he sees the schreen as pictured below. 
-![MockupGUI](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/2Select%20neighbourhood.PNG)
-All incidents are mentioned in the list on the right. By default, the top incident, which has the highest priority, is selected. The user can have a look at all information: some photos, a description given by the one who made the incident, etc. On the map, the selected incident will be highlighted in a different colour. He then decides whether to go there. In most cases he will just go there, but if he decides it is not that urgent (or has any other reasons to do so), he gets the option to either delete or postpone the incident. After doing this he can select another incident from the priority list. Instead of selecting an incident from the priority list, he can also select one of the incidents displayed on the maps. This might be a good addition for the plug-in if the user is very close to a report. 
+When he is logged in, he sees the schreen as pictured below. This is a map of Rotterdam with a list next to it of all the neighbourhoods of Rotterdam. The user selects one of those neighbourhoods, this will be the neighbourhood he will work in and see the incidents from.
+![Neighbourhoods](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/2Select%20neighbourhood.PNG)
+
+On the next page all incidents are mentioned in the list on the right and shown on the map on the left. The user can select an incident to see more information on the incident by clicking on the incident in the list. 
+![Incidents] (https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/3Select%20incident.PNG)
+
+Once an incident is selected some information on the incident is shown, such as the location, the name if possible some photos and/or a manual discription of the reporter. On this screen the user can decide whether to go to this incident or not. In most cases he will just go there, but if he decides it is not that urgent (or has any other reasons to do so), he gets the option to either delete or postpone the incident. If the user decides go to the incident it will get the quickest route to the incident on the next page.
+![Information incident](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/4Information%20incident.PNG)
+
+
+![Quickest route](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/5Navigation.PNG)
+
+
 
 When he has decided where to go, he presses a button to state he is going there, so for the other users, this incident will be labeled "in progress" in their priority list, so they know they don't have to go there anymore. For the user, the systems then also sets the navigation address to the location of the incident and will function like a route planner. When the user has arrived at the location he can inspect the incident on his own and decide if he might need help cleaning up this incident. If he does so, the incident will be reported "help needed" in the priority lists and other users will come and help. If the incident has been fixed, the user can state that in the interface, and then the incident will be deleted. There will also be an option that the user did not fix the problem, then he can choose again to either delete or postpone the incident. 
 
