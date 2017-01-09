@@ -18,7 +18,7 @@ Once an incident is selected some information on the incident is shown, such as 
 The quickest route will be a small map with a line which is the quickest route, the user can click a button to approve he's arrived at the location of the incident. 
 ![Quickest route](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/5Navigation.PNG)
 
-When the user has arrived at the location he gets the information given again and can inspect the incident on his own and decide if he might need help cleaning up this incident. If he does so he can click the button "I need help with this inciddent" and the incident will be reported "Help needed" in the priority lists and other users will come and help. If the incident has been fixed, the user can state that in the interface by clicking the button "I want to leave the incident", and then the incident will be deleted. There will also be an option that the user did not fix the problem, then he can choose again to either delete or postpone the incident.  
+When the user has arrived at the location he gets the information given again and can inspect the incident on his own and decide if he might need help cleaning up this incident. If he does so he can click the button "I need help with this inciddent" and the incident will be reported "Help needed" in the priority lists and other users will come and help. If the incident has been fixed, the user can state that in the interface by clicking the button "I want to leave the incident", and then the incident will be deleted. There will also be an option that the user did not fix the problem, then he can choose again to either delete or postpone the incident. After this the screen will go back to the page with the map of the neighbourhood and the incidents reported in that neighbourhood.
 ![Incident in progress](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/6Working%20on%20incident.PNG)
 
 ####Flowchart of the user
@@ -36,7 +36,7 @@ When the user has arrived at the location he gets the information given again an
 -	Location of vehicle/user
 -	Neighbourhood it works in
 
-####Pre-defined
+####Pre-defined DO WE STILL NEED/WANT TO USE THIS? IS IT IMPORTANT??
 -	Buildings
 	-	Location
 	-	Id of the building
