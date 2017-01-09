@@ -100,6 +100,7 @@ The SDSS has several analysis options:
 -	Sorting incidents in chosen neighbourhood by importance
 -	Selection of information on incident
 -	Calculate quickest route to incident
+
 ??-	Changing importance after time has passed
 -	Removing incidents from the list
 
