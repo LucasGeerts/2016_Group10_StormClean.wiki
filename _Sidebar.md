@@ -1,6 +1,6 @@
 ###[[StormClean|Home]]  
 [[Introduction]]  
-[[Concept]]  
+[[Use case]]  
 [[How-to]]  
 [[Data-Analysis-UI|Data   Analysis   UI]]  
 [[Development]]  
