@@ -10,12 +10,13 @@ When the user is logged in, he's started his woking day. On his screen he sees a
 
 [Link to selecting neighbourhood](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/2Select%20neighbourhood.PNG)
 
+Once he has selected the neighbourhood of Feijenoord he will get a map of all incidents in that neighbourhood and a map with those incidents. The list is sorted on the importance of each incident and the most important one is on top. The user can evaluate ths list of incidents and will select the most important one from the list and confirms this choice. 
 
-On the next page all incidents are mentioned in the list on the right and shown on the map on the left. The user can select an incident to see more information on the incident by clicking on the incident in the list. 
-![Incidents] (https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/3Select%20incident.PNG)
+[Link to selecting incident](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/3Select%20incident.PNG) 
 
-Once an incident is selected some information on the incident is shown, such as the location, the name if possible some photos and/or a manual discription of the reporter. On this screen the user can decide whether to go to this incident or not. In most cases he will just go there, but if he decides it is not that urgent (or has any other reasons to do so), he gets the option to either delete or postpone the incident. If the user decides go to the incident it will get the quickest route to the incident on the next page.
-![Information incident](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/4Information%20incident.PNG)
+Once the incident is selected information on the incident is shown, such as the location, the name, if possible some photos and/or a manual discription of the reporter. Now the user will decide whether to go to this incident or not. In most cases he will just go there, but if he decides it is not that urgent (or has any other reasons to do so), he gets the option to either delete or postpone the incident. If the user decides go to the incident it will get the quickest route to the incident on the next page.
+
+[Link to information incident](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/4Information%20incident.PNG)
 
 The quickest route will be a small map with a line which is the quickest route, the user can click a button to approve he's arrived at the location of the incident. 
 ![Quickest route](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/5Navigation.PNG)
