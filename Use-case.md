@@ -1,4 +1,3 @@
-## Use case
 _As the plugin is developed for different users with a similar goal, the exact implementation might slightly vary but in general the following use case should be representory for the use of StormClean._
 
 The user of this plugin will be a member of the storm cleaning team of the municipality of Rotterdam. These people drive in cars equiped with tools to clear away all damage caused by a storm. He uses this plugin to determine where to drive and to communicate with other members of the team. 
