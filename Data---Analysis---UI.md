@@ -11,34 +11,14 @@
 -	Location of vehicle/user
 -	Neighbourhood it works in
 
-####Pre-defined DO WE STILL NEED/WANT TO USE THIS? IS IT IMPORTANT??
--	Buildings
-	-	Location
-	-	Id of the building
-	-	Polygon
-	-	Function
-	-	Year built
-	-	In use?
--	Trees
-	-	Location
-	-	Id of the tree
-	-	Type
-	-	Diameter treetop
-	-	Diameter stem
+####Pre-defined
+-	Background
+	-	Background of the city/neighbourhood, buildings/roads/water/etc.
 -	Roads
-	-	Location
-	-	Id of the road
-	-	For what vehicle?
+	-	Possible roads for the clean up team
 -	Neighbourhood
-	-	Location
-	-	Id of the neighbourhood
-	-	Polygon
+	-	Polygon and location
 	-	Name of neighbourhood
-	-	Street names
--	Public transport
-	-	Location
-	-	Id of the route
-	-	Type of public transport
 
 ### Prioritizing the incidents
 The citizens that report the incidents have several options when reporting, these options are listed underneath. The numbers in front of the incident are the values of importance that is related to the incident. The higher the number the more important an incident is and the quicker help is needed from the clean up team.
