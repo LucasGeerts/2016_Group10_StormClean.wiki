@@ -5,3 +5,6 @@ Some aspects that were taken into account:
 - 	As often as possible, use the same scale for the maps
 - 	Show incidents with representative icons
 - 	Use colour and shade differences to highlight things
+
+In the 
+![Route to incident](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/Route.PNG)
