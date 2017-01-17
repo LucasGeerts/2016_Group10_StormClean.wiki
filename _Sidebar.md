@@ -2,7 +2,6 @@
 [[Introduction]]  
 [[Use case]]  
 [[How-to]]  
-[[Data-Analysis-UI|Data   Analysis   UI]]  
-[[Development]]  
+[[Data-Analysis-UI|Data   Analysis   UI]]    
 [[Reference]]  
 [[Authors]]
