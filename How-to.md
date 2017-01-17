@@ -5,7 +5,7 @@ If you would like to install the plugin StormClean there are some steps one need
 2. Install in QGIS the plugin "PDOK services plugin" from the pluginfolder
 3. Download the StormClean release from [this GitHub](https://github.com/LucasGeerts/2016_Group10_StormClean/releases/tag/V1.01)
 4. Unzip the release in the folder C:\Users\Username\.qgis2\python\plugins
-5. 
+5. Start QGIS and open the plugin (shown with a red leaf and named StormClean)
 
 ## How to use the UI
 
