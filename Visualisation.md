@@ -6,5 +6,5 @@ Some aspects that were taken into account:
 - 	Show incidents with representative icons
 - 	Use colour and shade differences to highlight things
 
-##Some examples 
+###Some examples 
 ![Route to incident](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/Route.PNG)
