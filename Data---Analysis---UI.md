@@ -80,5 +80,3 @@ The SDSS has several analysis options:
 -	Selection of information on incident
 -	Calculate quickest route to incident
 -	Removing incidents from the list
-
-## UI
