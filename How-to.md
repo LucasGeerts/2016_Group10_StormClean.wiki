@@ -7,7 +7,7 @@ If you would like to install the plugin StormClean there are some steps one need
 4. Unzip the release in the folder C:\Users\Username\.qgis2\python\plugins
 5. Start QGIS and open the plugin _(shown with a red leaf and named StormClean)_
 
-**Notice; It's very important to have PDOK installed and to have a working internet connection**
+**Notice: It's very important to have PDOK installed and to have a working internet connection**
 
 ## How to use the UI
 
