@@ -7,4 +7,5 @@ Some aspects that were taken into account:
 - 	Use colour and shade differences to highlight things
 
 ###Some examples 
+
 ![Route to incident](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/Route.PNG)
