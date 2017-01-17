@@ -4,5 +4,5 @@
 [[How-to]]  
 [[Data and analysis]]    
 [[Visualisation]]  
-[[Future improvements]]
+[[Future improvements]]  
 [[Authors]]
