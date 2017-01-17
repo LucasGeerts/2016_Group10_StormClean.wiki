@@ -6,7 +6,7 @@ The user starts its working day by logging in into the plug-in. Each employee of
 
 [Link to log-in screen](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/1Login.PNG)
 
-When the user is logged in, he's started his woking day. On his screen he sees a map of Rotterdam and a list with all the neighbourhoods of the municipality. In this stage he decides in what area he will work today or this part of the day. Today the neighbourhood Feijenoord is assigned to him. He selects the area of Feijenoord and will confirm that he wants to go there.
+When the user is logged in, he's started his woking day. On his screen he sees a map of Rotterdam and a list with all the neighbourhoods of the municipality. In this stage he decides in what area he will work today or this part of the day. Today the neighbourhood Feijenoord is assigned to him. He selects the area of Feijenoord. Besides this, he can also choose to go to the neighbourhood he's in right now by pressing this button.
 
 [Link to selecting neighbourhood](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/2Neighbourhood.PNG)
 
