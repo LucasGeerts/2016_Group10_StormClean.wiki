@@ -2,6 +2,6 @@
 [[Introduction]]  
 [[Use case]]  
 [[How-to]]  
-[[Data Analysis]]    
+[[Data and analysis]]    
 [[Reference]]  
 [[Authors]]
