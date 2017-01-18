@@ -12,7 +12,7 @@ If you would like to install the plugin StormClean there are some steps one need
 
 ## How to use the plugin
 
-1. Open the plugin by clicking on the icon with the red leaf. A new window will pop-up, which is the only window that is used when using StormClean. The map appearing in the QGis-window (on the background now) can be ignored. 
+Open the plugin by clicking on the icon with the red leaf. A new window will pop-up, which is the only window that is used when using StormClean. The map appearing in the QGis-window (on the background now) can be ignored. 
 
 When opened, the StormClean window will show the [login page](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/1Login.PNG). A username and password can be filled in (not required, as it is not in use yet by the official StormClean team). By clicking login, you proceed to the next page. Cancel will close the app and the questionmark-button will open this wiki in your internet browser. 
 
@@ -20,12 +20,11 @@ After login is pressed, [the second page](https://github.com/LucasGeerts/2016_Gr
 
 When a neighbourhood is selected, [the third page](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/3Incidents.PNG) will show a more detailed map of the neighbourhood, including icons of different incidents that are reported in that area and eventually your car in red. The list on the right will also mention these incidents, sorted on priority (the number in front of the short description). You can select a particular incident from this list. When you do this, the incident will become selected by a yellow square and a pop-up window will appear, asking if you want to select that incident. When no is pressed, you stay at the same page, when yes is pressed, you proceed. Furthermore, you can return to the previous page by clicking the Back button. 
 
-When you have selected an incident and confirmed you want to select it, [the fourth page](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/4Incident.PNG) is shown. This gives an..............
+When you have selected an incident and confirmed you want to select it, [the fourth page](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/4Incident.PNG) is shown. This gives pages gives an overview of the incident, including a map of the direct neighbourhood of the incident, a description, a photo (when provided) and additional information about the reporting. You can still decide not to go to the incident and return to the previous page by clicking 'Will you go to the incident? 'No'', or go there by clicking 'Yes'. 
 
+When you go there [the fifth page](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/5Route.PNG) will show the shortest route from your current location to the selected incident. The StormClean member will drive to the incident location and notify when he arrived by clicking 'Arrived at location'. The location of the car of the StormClean member from now on will be the location of the incident you just arrived at. 
 
-
-[Link to quickest route](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/5Route.PNG)
-[Link to incident in progress](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/6Incident%20at%20location.PNG)
+When arrived is clicked, [the page of the incident](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/6Incident%20at%20location.PNG) you are now is displayed. This provides the same information as already seen at page four, but now there are two extra buttons. By clicking 'I need help with this incident', you indicate help is needed and a pop-up window will confirm this. When you press 'I want to leave the incident', a pop-up window asking whether the incident is solved appears. When you press no, you have to confirm that you want to leave an unsolved incident, when you press yes, you return to the page of the neighbourhood you were in. There will now be one incident less!
 
 ## Some important notifications
 
@@ -37,5 +36,5 @@ In this section some more detailed explanation is provided for cases in which th
 2. Once you have announced you are going to an incident, you cannot return. 
 -- Explanation: Once the button 'Will you go to the incident: 'Yes'' is pressed, no return is possible. The plugin will register the StormClean car is arrived. If they decide not to go there after pressing the button, the program will still think they are arrived. So that will be the starting point for the next route calculation. 
 
-3. When you resolve an incident it is gone. 
+3. When you resolve an incident, it is gone. 
 -- Explanation: Solved incidents cannot be displayed, other than by completely reloading the plugin and making them unsolved again. 
