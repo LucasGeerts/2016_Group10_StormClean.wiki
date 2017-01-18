@@ -1,12 +1,14 @@
-_As the plugin is developed for different users with a similar goal, the exact implementation might slightly vary but in general the following use case should be representory for the use of StormClean._
+_The following use case is an example of a possible user of this plugin._
 
-The user of this plugin will be a member of the storm cleaning team of the municipality of Rotterdam. These people drive in cars equiped with tools to clear away all damage caused by a storm. He uses this plugin to determine where to drive and to communicate with other members of the team. 
+Kees de Groot is a member of the StormClean team in the municipality of Rotterdam. He is especially skilled in clearing fallen trees and water pumping out of drowned basements. He has his own company car: a new red Citroën Jumpy equiped with all kinds of tools to solve even the most severe storm damage. Before this plugin was released, he always had to call with the StormClean office, but to get all the information he wanted by phone, was not really handy. Now he can uses this plugin to determine where to go first, how to drive to there and to communicate with other members of the team. 
 
-The user starts its working day by logging in into the plug-in. Each employee of the clean up team has it's own log-in information with password. By using a log-in, he and his vehicle are located and everything he does, is saved on his account. This gives the employer an opportunity to see where every employee is and what he/she is working on.
+Today, Kees faces a busy day. Last night a violent storm has passed over Rotterdam and has caused a lot of damage and nuisance. When he is seated in his car, he starts his tablet and opens the StormClean plugin. He first has to log in, so what he does, is registered on Kees' name. Now his boss also gets the opportunity to see where every StormClean member is and what he or she is working on.
 
 [Link to log-in screen](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/1Login.PNG)
 
-When the user is logged in, he's started his woking day. On his screen he sees a map of Rotterdam and a list with all the neighbourhoods of the municipality. In this stage he decides in what area he will work today or this part of the day. Today the neighbourhood Feijenoord is assigned to him. He selects the area of Feijenoord. Besides this, he can also choose to go to the neighbourhood he's in right now by pressing this button.
+After he has logged in, Kees sees a map of Rotterdam and a list with all the neighbourhoods of the municipality. Kees lives in Capelle, so his own location right now is in Capelle aan den IJssel. As there is probably more than enough to do in his own neighbourhoods, he presses the button 'Go to current neighbourhood'. 
+
+
 
 [Link to selecting neighbourhood](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/2Neighbourhood.PNG)
 
