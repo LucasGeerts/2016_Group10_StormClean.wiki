@@ -12,16 +12,30 @@ If you would like to install the plugin StormClean there are some steps one need
 
 ## How to use the plugin
 
+1. Open the plugin by clicking on the icon with the red leaf. A new window will pop-up, which is the only window that is used when using StormClean. The map appearing in the QGis-window (on the background now) can be ignored. 
+
+When opened, the StormClean window will show the [login page](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/1Login.PNG). A username and password can be filled in (not required, as it is not in use yet by the official StormClean team). By clicking login, you proceed to the next page. Cancel will close the app and the questionmark-button will open this wiki in your internet browser. 
+
+After login is pressed, [the second page](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/2Neighbourhood.PNG) including a map of the neighbourhoods of Rotterdam will appear. There is a red car icon indicating where you are at the moment. In the menu on the right you can select a neighbourhood you want to look into for accidents. There is also a button to go to the neighbourhood you are in now. Furthermore, in all windows from now on you can return to the login page by clicking Log Out and get to the wiki by pressing the questionmark-button. 
+
+When a neighbourhood is selected, [the third page](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/3Incidents.PNG) will show a more detailed map of the neighbourhood, including icons of different incidents that are reported in that area and eventually your car in red. The list on the right will also mention these incidents, sorted on priority (the number in front of the short description). You can select a particular incident from this list. When you do this, the incident will become selected by a yellow square and a pop-up window will appear, asking if you want to select that incident. When no is pressed, you stay at the same page, when yes is pressed, you proceed. Furthermore, you can return to the previous page by clicking the Back button. 
+
+When you have selected an incident and confirmed you want to select it, [the fourth page](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/4Incident.PNG) is shown. This gives an..............
+
+
+
+[Link to quickest route](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/5Route.PNG)
+[Link to incident in progress](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/6Incident%20at%20location.PNG)
+
+## Some important notifications
+
 In this section some more detailed explanation is provided for cases in which the plugin may not be intuitive. Those are things to note when using the plugin. 
 
 1. Do not open the plugin multiple times. 
 -- Explanation: The plugin will reload itself automatically when it is closed. This is necessary as the layers will then be set to the right starting conditions. If this does not happen, modified layers will appear when you start the plugin and things will go wrong. 
 
-2. A username and password is not required. 
--- Explanation: The plugin has a login window, but as it is not in use by this official StormClean team, the login is not operational. Whatever the user fills in in the username and password windows, you can always proceed by clicking login.
-
-3. Once you have announced you are going to an incident, you cannot return. 
+2. Once you have announced you are going to an incident, you cannot return. 
 -- Explanation: Once the button 'Will you go to the incident: 'Yes'' is pressed, no return is possible. The plugin will register the StormClean car is arrived. If they decide not to go there after pressing the button, the program will still think they are arrived. So that will be the starting point for the next route calculation. 
 
-4. When you resolve an incident it is gone. 
+3. When you resolve an incident it is gone. 
 -- Explanation: Solved incidents cannot be displayed, other than by completely reloading the plugin and making them unsolved again. 
