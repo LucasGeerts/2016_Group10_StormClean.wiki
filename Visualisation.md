@@ -1,8 +1,8 @@
-For the most ultimate user experience the UI is designed with carefull thought. 
+For the most ultimate user experience the UI is designed with careful thought. 
 
 Some aspects that were taken into account:
-- 	Not to show too much information on one screen _(only show essential layers)_  
-- 	As often as possible, use the same scale for the maps
+- 	Only show relevant information on one screen  
+- 	Use the same scale for the maps as often as possible, but change it when useful
 - 	Show incidents with representative icons
 - 	Use colour and shade differences to highlight things
 
@@ -13,7 +13,7 @@ We added a button to go to the current neighbourhood, as this is the most logica
 
 ![Selecting incident](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/3Incidents.PNG) 
 The incidents are shown with different icons that correspond with the type of the accident. The location of the StormClean member is visualised by a red car, as he will be by car and we wanted this location to stand out. 
-On the right side of the screen, the list of the incident in the region are displayed. Also incidents in close neighbourhoods are displayed, as the neighbourhood border are no barriers and an incident in a adjacent neighbourhood may be closer than one on the other side of the neighbourhood the StormClean member is currently in. The incidents are sorted on priority, with highest priority on top of the list. 
+On the right side of the screen, the list of the incident in the region are displayed. Also incidents in close neighbourhoods are displayed, as the neighbourhood border are no barriers. An incident in an adjacent neighbourhood may be closer than one on the other side of same the neighbourhood the StormClean member is currently in. The incidents are sorted on priority, with highest priority on top of the list. 
 
 ![Route to incident](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/Route.PNG)
 The route is clearly visible by the blue line, which is a different kind of blue than the water. The zoom extent is set to the route layer, plus a margin. 
