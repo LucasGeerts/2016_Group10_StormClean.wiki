@@ -8,4 +8,5 @@ Some aspects that were taken into account:
 
 ###Some examples 
 
+![Link to log-in screen](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/1Login.PNG)
 ![Route to incident](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/Route.PNG)
