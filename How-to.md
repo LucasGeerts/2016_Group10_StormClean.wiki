@@ -31,10 +31,10 @@ When 'Arrived' is clicked, [the page of the incident](https://github.com/LucasGe
 In this section some more detailed explanation is provided for cases in which the plugin may not be intuitive. Those are things to note when using the plugin. 
 
 1. Do not open the plugin multiple times. 
--- Explanation: The plugin will reload itself automatically when it is closed. This is necessary as the layers will then be set to the right starting conditions. If this does not happen, modified layers will appear when you start the plugin and things will go wrong. 
+Explanation: The plugin will reload itself automatically when it is closed. This is necessary as the layers will then be set to the right starting conditions. If this does not happen, modified layers will appear when you start the plugin and things will go wrong. 
 
 2. Once you have announced you are going to an incident, you cannot return. 
--- Explanation: Once the button 'Will you go to the incident: 'Yes'' is pressed, no return is possible. The plugin will register the StormClean car is arrived. If they decide not to go there after pressing the button, the program will still think they are arrived. So that will be the starting point for the next route calculation. 
+Explanation: Once the button 'Will you go to the incident: 'Yes'' is pressed, no return is possible. The plugin will register the StormClean car is arrived. If they decide not to go there after pressing the button, the program will still think they are arrived. So that will be the starting point for the next route calculation. 
 
 3. When you resolve an incident, it is gone. 
--- Explanation: Solved incidents cannot be displayed, other than by completely reloading the plugin and making them unsolved again. 
+Explanation: Solved incidents cannot be displayed, other than by completely reloading the plugin and making them unsolved again. 
