@@ -1,4 +1,3 @@
-## Future improvements
 There are several improvements we would love to implement, but due to time restrictions were not able to. On this wiki pages they are listed. 
 
 ###Make it able to select incidents by clicking on the map
