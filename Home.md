@@ -6,16 +6,14 @@ The plugin allows the user to analyse Voluntary Geographic Information (**VGI**)
 
 # Content of this wiki
 
-**Introduction** is about the goal of the plugin and its users. 
-**Use Case** is the story of a working day of a ficitious user, who is member of the StormClean team
-**How to** provides information on how to install the plugin and provides a step-by-step description of all its functionality. 
+**Introduction** is about the goal of the plugin and its users.    
+**Use Case** is the story of a working day of a ficitious user, who is member of the StormClean team.     
+**How to** provides information on how to install the plugin and provides a step-by-step description of all its functionality.    
 **Data and Analysis** gives an overview of all layer attributes, the way prioritising is done and a flowchart of the data.
 **Visualisation** contains many example on how choices on visualisation are made. 
 **Future Improvement** sums a list of nice improvements the authors wanted to make, but were not able to. 
 
-# StormClean
-**GEO 1005 - 2016/2017**  
-Spatial Decision Support Systems for Planning and Crisis Management  
+# Authors
 
 **Students**  
 Cathelijne Kleijwegt  
@@ -25,3 +23,6 @@ Daniël Kersbergen
 **Supervisors**  
 Dr. S. Zlatanova  
 J.A. Lopes Gil  
+
+**GEO 1005 - 2016/2017**  
+Spatial Decision Support Systems for Planning and Crisis Management  
