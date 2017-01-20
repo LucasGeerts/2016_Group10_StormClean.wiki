@@ -18,8 +18,8 @@ On the right side of the screen, the list of the incident in the region are disp
 ![Route to incident](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/Route.PNG)
 The route is clearly visible by the blue line, which is a different kind of blue than the water. The zoom extent is set to the route layer, plus a margin. 
 
-![Incident at location](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/8Incident%20at%20location.PNG)
+![Incident at location](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/08Incident%20at%20location.PNG)
 The selected incident has a subtle yellow square to indicate that is the selected one. Furthermore, the zoom extent of this map is lower than on the previous map, so the user can have a more careful look on the surrounding area of the incident. A photo, when provided, is displayed relative big, as this gives a lot of relevant information. 
 
-![Pop up](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/7Pop-up%20message.PNG)
+![Pop up](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/07Pop-up%20message.PNG)
 Different pop-up messages are used to ask for confirmation. This is especially done when the user has to make an 'important' decision, e.g. leaving the incident when it's not yet solved!
