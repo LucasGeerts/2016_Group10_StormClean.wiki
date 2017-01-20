@@ -10,7 +10,7 @@ After he has logged in, Kees sees a map of Rotterdam and a list with all the nei
 
 He then sees on his device a map of Capelle. There are only two incidents in his neighbourhood. They have the same priority: priority 2. Kees first selects the blocked road and confirms his choice. On the next screen, he sees a quick overview of all information available: it's on a bike lane, and on the photo is visible that the branches aren't really big. The one who mentioned this, put in the description it is very annoying, but Kees decides not to go there and returns to the map of Capelle. 
 
-[Picture of branches on bike lane](has to be uploaded)
+[Picture of branches on bike lane](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/09Blocked%20road%20branches%20Capelle.PNG)
 
 He then selects the other incident in Capelle: roof damage. Ouch! They uploaded a picture here and it seems to be pretty severe! He decides to go there. The shortest route is automatically calculated for him and he start driving to the incident. When Kees has arrived, he tells it to the StormClean plugin by pressing the button. He then sees the screen with information about the accident again, but he doesn't pay much attention to it: he gets out of his Citroën Jumpy and talks with the house owner. For the roof reparation, a contractor has to be called, but Kees cleans up all the roof tiles that were fallen on the street. He also removed a part of the roof that was still on top of the house, but could fall every moment on the neighbouring street. That was easily solved! Kees gets to his car again and states that the incident is solved and he leaves the incident. 
 
@@ -18,11 +18,11 @@ He then selects the other incident in Capelle: roof damage. Ouch! They uploaded 
 
 Now there is only one incidents lef in Capelle, and Kees is already really close to Feyenoord. In Feyenoord always happens a lot, for some reason. He returns to the screen where he can select a neighbourhood, and he selects Feyenoord. Kees was right: there were many incidents in Feyenoord. On top of the list, priority 4, are two incidents that are relation to the train. When he looks at the map, he notices that they are also really close to eachother. He decides to select that incident and even though there is not much information provided, he goes there.  
 
-[Picture of Feyenoord map](has to be uploaded)
+[Picture of Feyenoord map](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/10Train%20Feyenoord.PNG)
 
 When he arrives at the place of the incident, he understands why it is reported 7 times! A whole train signal post is blown down and now blocks the rail crossing! It has hit some wires as well: Kees cannot solve this on his own. He states: 'I need help with this incident' and hopes one of his colleagues will be able to assist him very soon! 
 
-[Picture of train need help](has to be uploaded)
+[Picture of train need help](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/11Train%20need%20help.PNG)
 
 ####Flowchart of the user
 Kees himself has never taken a look at this, but this is a schematic version of his decision making and the way the plugin handles it.  
