@@ -69,6 +69,10 @@ The citizens that report the incidents have several options when reporting, thes
 ####Other damage:
 -	_2:_ Overturned watervehicle
 
+### Data Model (UML)
+
+![UML](https://github.com/LucasGeerts/2016_Group10_StormClean/blob/master/UMLfinal.png)
+
 ### Flowchart of the data
 
 ![Flowchart](https://github.com/LucasGeerts/GEO1005-Group-10-2016/blob/master/Flowchart2.png)
