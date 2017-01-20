@@ -5,7 +5,7 @@
 -	Location of incident
 -	Photos _(optional)_
 -	Manual discription _(optional)_
--	Time or reporting the incident
+-	Time of reporting the incident
 
 ####User
 -	UserId
